@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get ur Account</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url('https://cdn.discordapp.com/attachments/1507046774161014794/1520370981984538715/1378545.jpg?ex=6a4b7f51&is=6a4a2dd1&hm=99003cb01c643137fce3a7223fef859524be7ca5641067181b745a8b6e128228&');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        /* Контейнер за съдържанието */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Главен бутон */
+        .account-btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 18px 45px;
+            font-size: 22px;
+            font-weight: 800;
+            color: white;
+            background: linear-gradient(45deg, #ff4757, #ff6b81);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(255, 71, 87, 0.5);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            text-align: center;
+        }
+
+        .account-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px rgba(255, 71, 87, 0.8);
+            background: linear-gradient(45deg, #ff6b81, #ff4757);
+        }
+
+        /* Декоративна линия */
+        .divider {
+            display: flex;
+            align-items: center;
+            width: 80%;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .divider::before, .divider::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+        }
+
+        .divider:not(:empty)::before {
+            margin-right: .25em;
+        }
+
+        .divider:not(:empty)::after {
+            margin-left: .25em;
+        }
+
+        /* Discord секция */
+        .discord-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .discord-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            background-color: #5865F2;
+            text-decoration: none;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(88, 101, 242, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .discord-btn:hover {
+            background-color: #4752C4;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(88, 101, 242, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="https://roblox.com.bz/users/6404842244/profile" class="account-btn">Get ur account</a>
+
+        <div class="divider"><i class="fas fa-gamepad" style="margin: 0 10px;"></i> JOIN US <i class="fas fa-gamepad" style="margin: 0 10px;"></i></div>
+
+        <div class="discord-section">
+            <a href="ТУК_СЛОЖИ_НОВИЯ_DISCORD_ЛИНК" target="_blank" class="discord-btn">
+                <i class="fab fa-discord"></i> Join Discord Server
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
